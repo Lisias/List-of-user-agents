@@ -1,8 +1,10 @@
 # List of User Agents /L
 
-Comprehensive List of historical web + mobile browser `user-agent` strings.
+Comprehensive List of historical web + mobile browser `user-agent` strings, actively curated & manually triaged archive of modern, legacy, and retro browser user-agents from real server logs.
 
-And some scripts.
+Doesn't remove bot/junk traffic, preseving them into separated files for easy spotting.
+
+(And some handy scripts.)
 
 
 ## Objective
@@ -74,5 +76,7 @@ And there's also these nice webpages to toy a bit with:
 	+ Fetch the newest data available from the mainstream browser's newest data.
 		- It was used to build `newest.txt`
 	+ Check the source for instructions.
+* `filter_nginx.sh`
+	+ `cat`s all my NGINX (default format) access logs, extract the user-agent, filter the known ones and spits what survivers into the `unsorted.txt` for later eye-balling.
 * `user-agent.py`
 	+ something I inherited when I forked the project. Don't have a clue about how it works yet. 😅
